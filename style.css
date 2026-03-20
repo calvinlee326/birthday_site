@@ -1,0 +1,85 @@
+body {
+    text-align: center;
+    font-family: 'Happy Monkey', cursive;
+    background:linear-gradient(lightblue, lightpink) ;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+#bff{
+    border-radius: 50%;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid #efb0c9;
+}
+
+h1, h2, h3, h4, p {
+    text-shadow: 0 0 1px black;
+}
+
+#bday-age{
+    background: #efb0c9;
+    padding: 6px 10px;
+    border-radius: 6px;
+    margin: 5px, 0, 10px, 0;
+}
+
+#bday-date{
+    margin: 0;
+    background: #efb0c9;
+    padding: 6px 10px;
+    border-radius: 6px;
+}
+
+#header{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.gift-img{
+    margin: 0 auto;
+    width: 400px;
+    height: 300px;
+    border: 6px solid white;
+    border-radius: 3px;
+    background-image: url("images/Gifts.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#gift-happy:hover{
+    background-image: url("images/giphy.gif");
+}
+
+#gift-hot:hover{
+    background-image: url("images/hot.gif");
+}
+
+.gift-section{
+    margin: 40px, 0, 5px, 0;
+}
+
+.gift-title{
+    margin-bottom: 10px;
+}
+
+.gift-hint{
+    color: #696969;
+    font-size: 15px;
+}
+
+#footer{
+    font-style: italic;
+    width: 500px;
+    margin: 40px, auto;
+}
+
+a{
+    color:white;
+}
